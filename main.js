@@ -106,7 +106,7 @@ function openModal(id) {
     <div class="modal-section">
       <h4>📞 How to Order</h4>
       <p>Please contact us via WhatsApp or email for pricing and availability. We export to pharmacies and healthcare providers worldwide.</p>
-      <a href="https://wa.me/8562056421530" class="whatsapp-btn" target="_blank">
+      <a href="https://wa.me/8618623530622" class="whatsapp-btn" target="_blank">
         💬 Contact on WhatsApp
       </a>
     </div>

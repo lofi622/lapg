@@ -279,7 +279,7 @@ img { max-width: 100%; height: auto; }
   display: inline-block;
 }
 
-/* Modal */
+/* Modal - Enlarged for better product image viewing */
 .modal-overlay {
   display: none;
   position: fixed;
@@ -294,9 +294,9 @@ img { max-width: 100%; height: auto; }
 .modal {
   background: #fff;
   border-radius: var(--radius);
-  max-width: 800px;
+  max-width: 1000px;
   width: 100%;
-  max-height: 90vh;
+  max-height: 95vh;
   overflow-y: auto;
   position: relative;
 }
@@ -309,17 +309,22 @@ img { max-width: 100%; height: auto; }
   background: none;
   border: none;
   color: var(--text-light);
+  z-index: 10;
 }
 .modal-close:hover { color: var(--dark); }
 .modal-body {
-  padding: 40px;
+  padding: 24px;
 }
 .modal-img {
   text-align: center;
-  margin-bottom: 24px;
+  margin-bottom: 20px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 16px;
 }
 .modal-img img {
-  max-height: 280px;
+  max-height: 520px;
+  max-width: 100%;
   object-fit: contain;
 }
 .modal h2 {
@@ -513,4 +518,6 @@ img { max-width: 100%; height: auto; }
   .nav { display: none; }
   .mobile-menu-btn { display: block; }
   .btn-outline { margin-left: 0; margin-top: 12px; }
+  .modal { max-width: 100%; }
+  .modal-img img { max-height: 350px; }
 }
