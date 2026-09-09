@@ -8,7 +8,16 @@ fetch('products.json')
     products = data;
     renderProducts();
     updateStats();
+    handleProductParam();
   });
+
+function handleProductParam() {
+  const pid = new URLSearchParams(location.search).get('p');
+  if (!pid) return;
+  const p = products.find(x => String(x.id) === String(pid));
+  if (p) openModal(p.id);
+  try { history.replaceState(null, '', location.pathname); } catch (e) {}
+}
 
 function updateStats() {
   document.getElementById('stat-products').textContent = products.length;

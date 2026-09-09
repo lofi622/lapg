@@ -116,6 +116,7 @@ products = window._products || [];
 renderProducts();
 updateStats();
 document.getElementById('product-count').textContent = 'Showing all ' + products.length + ' products';
+handleProductParam();
 </script>
 <style>
   #back-to-top { position: fixed; right: 18px; bottom: 24px; width: 46px; height: 46px; border-radius: 50%; border: none; background: var(--primary); color: #fff; font-size: 20px; line-height: 1; cursor: pointer; box-shadow: 0 4px 14px rgba(0,0,0,.25); opacity: 0; visibility: hidden; transition: opacity .25s, visibility .25s, transform .25s; transform: translateY(8px); z-index: 999; }
