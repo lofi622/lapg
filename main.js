@@ -31,7 +31,7 @@ function renderProducts() {
     filtered = filtered.filter(p => 
       p.name_en.toLowerCase().includes(search) ||
       (p.generic_name && p.generic_name.toLowerCase().includes(search)) ||
-      p.name_cn.includes(search)
+      (p.name_cn || '').includes(search)
     );
   }
   
